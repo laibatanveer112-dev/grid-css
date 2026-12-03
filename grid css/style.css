@@ -1,0 +1,107 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(201, 137, 137, 0.432);
+    font-family: -apple-system, BlinkMacSystemFont,Arial, sans-serif;
+}
+.card{
+    background-color: white;
+    width: 650px;
+    height: 515px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px ;
+
+}
+h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 48px;
+    font-weight: 800px;
+    color:blue;
+}
+.subtitle{
+    text-align: center;
+    color: black;
+    margin: 8px 0 30px 0;
+    font-size: 18px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+
+}
+.box{
+    border-radius: 10px;
+    padding: 30px 15px;
+    align-items: center;
+    color:white;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 1.1;
+}
+.box p{
+    font-size: 13px;
+    font-weight: normal;
+    margin: 5px 0 0 0;
+}
+
+.b1 {
+    background-color: red; 
+    grid-column: span 2;
+    
+}
+.b3{
+    background-color: rgba(255, 255, 0, 0.925);
+    color: black;
+}
+.b2{
+    background-color: rgba(0, 0, 0, 0.726);
+    color: white;
+}
+.b4{
+    background-color: rgba(0, 0, 255, 0.884);
+    color: white;
+}
+.yellow{
+    background-color: yellow;
+    border-radius: 10px;
+
+}
+.b5{
+    background-color: green;
+    color: white;
+    
+}
+.b6{
+    background-color: orangered;
+    color: black;
+    grid-column: span 2;
+    text-align: center;
+}
+.card{
+    grid-column: span 3;
+    background-color:rgba(255, 255, 255, 0.863)255, 255, 255, 0.877)
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+}
+.code{
+    margin-top: 15px;
+    background-color: rgba(128, 128, 128, 0.336);
+    
+}
+
+
+
+
+
+
+    
+
+    
+
